@@ -46,6 +46,29 @@ Copy `skills/ai-business-card-maker/` into `~/.gemini/config/skills/`, `~/.claud
 
 ---
 
+## Core Capabilities & Functional Overview / Chức năng Cốt lõi
+
+1. **Structured AI Execution:** Loads the full operating manual in `skills/ai-business-card-maker/SKILL.md` and bilingual templates in `skills/ai-business-card-maker/references/templates.md`.
+2. **Input Schema Validation:** Validates required context fields (`goal`, `context`, `audience`, `outputFormat`) before execution.
+3. **5-Language CLI Tooling (`scripts/`):** Ships ready-to-run utilities in **Python, TypeScript, JavaScript, Shell, and PowerShell**.
+
+### Sample Prompts / Câu lệnh mẫu
+- *"When a founder, sales rep, freelancer, or agency needs a new personal or company business card layout"*
+- *"Khi doanh nhân, nhân viên kinh doanh hoặc freelancer cần thiết kế danh thiếp mới chuẩn in ấn và kèm mã QR lưu danh bạ nhanh"*
+- *"When converting brand guidelines into front/back card specs, vCard QR payloads, and print-house production notes"*
+
+## Multi-Language CLI Runners (`scripts/`)
+
+| Language | File | Sample Commands |
+| :--- | :--- | :--- |
+| **Python** | `scripts/run_skill.py` | `python scripts/run_skill.py --template input.json` / `--validate input.json` |
+| **TypeScript** | `scripts/skill_runner.ts` | `node scripts/skill_runner.ts --validate input.json` |
+| **JavaScript** | `scripts/validate_skill.js` | `node scripts/validate_skill.js --template input.json` |
+| **Shell (Bash)** | `scripts/quickstart.sh` | `bash scripts/quickstart.sh --info` |
+| **PowerShell** | `scripts/Invoke-Skill.ps1` | `pwsh -File scripts/Invoke-Skill.ps1 -Mode Info` |
+
+---
+
 ## License / Giấy phép
 
 Released under the **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (VBC).
