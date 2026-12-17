@@ -1,0 +1,18 @@
+{
+  "name": "ai-business-card-maker",
+  "displayName": "AI Business Card Maker - Design print-ready and digital QR/vCard business cards with crisp typography and bleed specs | Thiết kế danh thiếp in ấn chuẩn kích thước và danh thiếp số tích hợp mã QR",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ai-business-card-maker",
+  "homepage": "https://github.com/vbc-official/ai-business-card-maker",
+  "description": "Design print-ready and digital QR/vCard business cards with crisp typography and bleed specs. Thiết kế danh thiếp in ấn chuẩn kích thước và danh thiếp số tích hợp mã QR. Target: Founders, Sales, Freelancers / Doanh nhân, Kinh doanh.",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "When a founder, sales rep, freelancer, or agency needs a new personal or company business card layout",
+    "Khi doanh nhân, nhân viên kinh doanh hoặc freelancer cần thiết kế danh thiếp mới chuẩn in ấn và kèm mã QR lưu danh bạ nhanh",
+    "When converting brand guidelines into front/back card specs, vCard QR payloads, and print-house production notes"
+  ]
+}
