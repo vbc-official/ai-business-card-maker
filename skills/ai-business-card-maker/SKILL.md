@@ -1,7 +1,7 @@
 ---
 name: ai-business-card-maker
 description: >-
-  Use when applying AI Business Card Maker: Design print-ready and digital QR/vCard business cards with crisp typography and bleed specs. Thiết kế danh thiếp in ấn chuẩn kích thước và danh thiếp số tích hợp mã QR.
+  Use when you need to design print-ready and digital QR/vCard business cards with crisp typography and bleed specs | Kích hoạt khi cần thiết kế danh thiếp in ấn chuẩn kích thước và danh thiếp số tích hợp mã QR.
 ---
 
 # AI Business Card Maker
